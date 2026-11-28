@@ -13,7 +13,7 @@ Aplicación para Android para la gente de la sierra: pedir ayuda en una emergenc
 
 ## Versión actual
 
-1.0.0. Las versiones anteriores están en [Releases](https://github.com/Cuatr0Ka/por-la-sierra-descargas/releases).
+1.0.1. Las versiones anteriores están en [Releases](https://github.com/Cuatr0Ka/por-la-sierra-descargas/releases).
 
 ## Comprobar que el archivo es el auténtico (opcional)
 
